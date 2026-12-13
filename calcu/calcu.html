@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background: #ff4da6;
+      color: #000000;
+      border: 3px solid #000000;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-family: Arial, sans-serif;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+    }
+    .back-btn:hover {
+      background: #ff4da6;
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="../index.html#projects" class="back-btn">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Student Grade Calculator</h1>
+
+    <label>Quiz 1</label>
+    <input type="text" id="quiz1" placeholder="Enter Quiz 1 Score">
+
+    <label>Quiz 2</label>
+    <input type="text" id="quiz2" placeholder="Enter Quiz 2 Score">
+
+    <label>Quiz 3</label>
+    <input type="text" id="quiz3" placeholder="Enter Quiz 3 Score">
+
+    <label>Performance Task 1</label>
+    <input type="text" id="pt1" placeholder="Enter Performance Task 1 Score">
+
+    <label>Performance Task 2</label>
+    <input type="text" id="pt2" placeholder="Enter Performance Task 2 Score">
+
+    <label>Performance Task 3</label>
+    <input type="text" id="pt3" placeholder="Enter Performance Task 3 Score">
+
+    <label>Attendance</label>
+    <input type="text" id="attendance" placeholder="Enter Attendance Score">
+
+    <label>Midterm Grade</label>
+    <input type="text" id="midterm" placeholder="Enter Midterm Grade">
+
+    <button onclick="computeGrade()">Compute Final Grade</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
