@@ -92,11 +92,11 @@ a { text-decoration: none; color: inherit; }
   width: 100%; padding: 18px 20px; margin-bottom: 14px;
   font-family: inherit; font-size: 1rem;
   background: var(--white);
-  color: var(--text);                 /* this line makes your typing visible */
+  color: var(--text);                
   border: 2px solid var(--main); border-radius: 14px;
 }
 .form input:focus, .form textarea:focus { outline: 3px solid rgba(255, 77, 166, 0.4); }
-::placeholder { color: #b07a93; }     /* the "Full Name", "Email" words */
+::placeholder { color: #b07a93; }    
 .form-msg { font-weight: 600; margin-bottom: 14px; }
 .form-msg.error { color: #ff6b81; }
 .form-msg.success { color: #6be58f; }
