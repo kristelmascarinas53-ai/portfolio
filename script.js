@@ -1,4 +1,3 @@
-// ===== 1. MOBILE MENU =====
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('nav');
 const navLinks = document.querySelectorAll('.nav-link');
@@ -13,7 +12,6 @@ navLinks.forEach(function (link) {
   });
 });
 
-// ===== 2. ACTIVE NAV LINK + BACK-TO-TOP BUTTON =====
 const topBtn = document.getElementById('topBtn');
 
 function updateActiveLink() {
@@ -28,7 +26,6 @@ function updateActiveLink() {
     }
   });
 
-  // when scrolled to the very bottom, highlight the last link
   if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 5) {
     current = navLinks[navLinks.length - 1].getAttribute('href').replace('#', '');
   }
@@ -51,7 +48,6 @@ topBtn.addEventListener('click', function () {
   window.scrollTo(0, 0);
 });
 
-// ===== 3. CONTACT FORM VALIDATION =====
 const form = document.getElementById('contactForm');
 const formMsg = document.getElementById('formMsg');
 
@@ -84,5 +80,4 @@ function showMessage(text, type) {
   formMsg.className = 'form-msg ' + type;
 }
 
-// ===== 4. AUTO YEAR IN FOOTER =====
 document.getElementById('year').textContent = new Date().getFullYear();
